@@ -34,14 +34,14 @@
   "crawl": {
     "pagesCrawled": 60,
     "pagesWithIssues": 60,
-    "totalIssues": 194,
+    "totalIssues": 176,
     "hasLlmsTxt": true,
     "hasRobotsTxt": true,
     "robotsBlocksAiCrawlers": false,
     "issueCounts": {
       "Missing title": 1,
       "Missing meta description": 31,
-      "No H1": 23,
+      "No H1": 5,
       "Missing canonical": 1,
       "Missing Open Graph tags": 1,
       "No structured data (JSON-LD)": 1,
@@ -294,24 +294,24 @@
         "titleLength": 22,
         "description": "Why Choose Eggoz ? Eggoz eggs go through an extensive and thoughtful process straight from our farms so that you receive every bit of nutritional goodness on your plate. Biosecurity Check Strict biosecurity measures ensure hens live in a clean and secure environment. Hens remain healthy, stress-free, and well cared for",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -321,24 +321,24 @@
         "titleLength": 17,
         "description": "Every Eggoz egg is farm-fresh, sourced from hens fed 100% herbal feed, resulting in bright orange yolks. Our range includes white eggs, brown eggs, free-range eggs, and Nutra Plus eggs, all of which undergo 11 safety checks. Visit our website to buy eggs online and elevate your protein intake with nutrition.",
         "descriptionLength": 309,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (309 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -374,24 +374,24 @@
         "titleLength": 23,
         "description": "LEGAL &amp; PRIVACY POLICY Effective date: 2021-11-20 1. Introduction Welcome to NUPA Technologies Private Limited (Eggoz) an IT Company in the field of Organic Eggs Distribution. NUPA Technologies Private Limited (Eggoz) (“us”, “we”, or “our”) operates http://eggoz.in (hereinafter referred to as “Service”) having the",
         "descriptionLength": 319,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (319 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -428,24 +428,24 @@
         "titleLength": 25,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -455,23 +455,23 @@
         "titleLength": 31,
         "description": "Your subscription has been cancelled We hope to see you soon! Please visit our store again for the valuable gifts and promotions!",
         "descriptionLength": 129,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -481,23 +481,23 @@
         "titleLength": 28,
         "description": "Receiving invoice reminders successfully cancelled",
         "descriptionLength": 50,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -507,23 +507,23 @@
         "titleLength": 32,
         "description": "Receiving these notifications successfully cancelled",
         "descriptionLength": 52,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -533,23 +533,23 @@
         "titleLength": 41,
         "description": "Receiving these notifications successfully cancelled You can resume it anytime in the app",
         "descriptionLength": 89,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -559,24 +559,24 @@
         "titleLength": 25,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -586,24 +586,24 @@
         "titleLength": 14,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -624,13 +624,13 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 122,
+        "words": 142,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "Thin content (122 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -671,23 +671,23 @@
         "titleLength": 18,
         "description": "Your complaint has been successfully submitted. Our team will get back to you as soon as possible.",
         "descriptionLength": 98,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -697,24 +697,24 @@
         "titleLength": 19,
         "description": "TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Select Packed Date (dd/mm/yyyy) Submit Thanks for Purchasing eggs from us! Your eggs have gone through 11 safety checks, and are delivered farm fresh. Here's the journey of your egg. EGGS LAID ON : Place of origin : Location of the farm : , EGGS RECEIVED &a",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -724,24 +724,24 @@
         "titleLength": 32,
         "description": "TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Submit Thanks for Purchasing eggs from us! Your eggs have gone through 11 safety checks, and are delivered farm fresh. Here's the journey of your egg. EGGS LAID ON : Place of origin : Location of the farm : , EGGS RECEIVED &amp; QUALITY CHECK DONE ON : Proc",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -777,24 +777,24 @@
         "titleLength": 27,
         "description": "Privacy PolicyThis privacy policy applies to the Eggoz Sales App (hereby referred to as \"Application\") for mobile devices that was created by Nupa Technologies Private Limited (hereby referred to as \"Service Provider\") as a Free service. This service is intended for use \"AS IS\". Information Collection and UseThe Applic",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -841,24 +841,24 @@
         "titleLength": 13,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -915,24 +915,24 @@
         "titleLength": 33,
         "description": "Steps to Delete Your Eggoz Account: Open the Eggoz App and log in to your account. Navigate to the Profile section. Tap the Delete Account button. Review the confirmation message and confirm your request to permanently delete your account.",
         "descriptionLength": 239,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (239 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1007,24 +1007,24 @@
         "titleLength": 18,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1045,14 +1045,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 122,
+        "words": 142,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "Thin content (122 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1092,24 +1092,24 @@
         "titleLength": 20,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },

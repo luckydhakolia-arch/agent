@@ -746,7 +746,7 @@
     },
     {
       "date": "2026-12-16",
-      "totalIssues": 194,
+      "totalIssues": 176,
       "pagesWithIssues": 60,
       "pagesCrawled": 60
     }
@@ -2039,8 +2039,8 @@
     },
     {
       "date": "2026-12-16",
-      "ttfbMs": 232,
-      "totalKb": 201,
+      "ttfbMs": 204,
+      "totalKb": 200,
       "issues": 3
     }
   ],

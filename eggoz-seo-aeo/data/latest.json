@@ -1,47 +1,83 @@
 {
   "date": "2026-12-16",
-  "kind": "daily",
+  "kind": "free",
   "brand": "Eggoz",
   "seo": {
-    "error": "GSC_SERVICE_ACCOUNT_JSON is not set"
+    "skipped": true,
+    "reason": "Search Console not connected. Run `npm run auth:gsc` to authorise as yourself — no service account or property owner needed."
   },
   "psi": {
+    "method": "http-probe",
+    "note": "Credential-free measurement. Server timing and transferred weight are real; LCP/CLS/INP need a browser and are not measured.",
+    "budget": {
+      "ttfbMs": 800,
+      "htmlKb": 150,
+      "totalKb": 2048,
+      "blockingScripts": 5
+    },
     "pages": [
       {
         "url": "https://eggoz.in/",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "ttfbMs": 148,
+        "loadMs": 151,
+        "htmlKb": 192,
+        "totalKb": 227,
+        "weightMeasured": 23,
+        "weightUnknown": 40,
+        "blockingScripts": 0,
+        "scripts": 19,
+        "stylesheets": 13,
+        "images": 31,
+        "imagesNoDims": 29,
+        "imagesNoLazy": 12,
+        "issues": [
+          "Heavy HTML (192KB, budget 150KB)",
+          "29 images without width/height — layout shift risk"
+        ]
       },
       {
         "url": "https://eggoz.in/products",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "ttfbMs": 260,
+        "loadMs": 262,
+        "htmlKb": 136,
+        "totalKb": 173,
+        "weightMeasured": 24,
+        "weightUnknown": 22,
+        "blockingScripts": 0,
+        "scripts": 19,
+        "stylesheets": 15,
+        "images": 12,
+        "imagesNoDims": 1,
+        "imagesNoLazy": 1,
+        "issues": [
+          "1 images without width/height — layout shift risk"
+        ]
       },
       {
         "url": "https://eggoz.in/about",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "error": "HTTP 404"
       },
       {
         "url": "https://eggoz.in/blog",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "error": "HTTP 404"
       }
     ],
-    "avgPerformance": null,
-    "avgSeo": null
+    "avgTtfbMs": 204,
+    "avgTotalKb": 200,
+    "pagesOverBudget": 2,
+    "totalIssues": 3
   },
   "crawl": {
     "pagesCrawled": 60,
     "pagesWithIssues": 60,
-    "totalIssues": 194,
+    "totalIssues": 176,
     "hasLlmsTxt": true,
     "hasRobotsTxt": true,
     "robotsBlocksAiCrawlers": false,
     "issueCounts": {
       "Missing title": 1,
       "Missing meta description": 31,
-      "No H1": 23,
+      "No H1": 5,
       "Missing canonical": 1,
       "Missing Open Graph tags": 1,
       "No structured data (JSON-LD)": 1,
@@ -294,24 +330,24 @@
         "titleLength": 22,
         "description": "Why Choose Eggoz ? Eggoz eggs go through an extensive and thoughtful process straight from our farms so that you receive every bit of nutritional goodness on your plate. Biosecurity Check Strict biosecurity measures ensure hens live in a clean and secure environment. Hens remain healthy, stress-free, and well cared for",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -321,24 +357,24 @@
         "titleLength": 17,
         "description": "Every Eggoz egg is farm-fresh, sourced from hens fed 100% herbal feed, resulting in bright orange yolks. Our range includes white eggs, brown eggs, free-range eggs, and Nutra Plus eggs, all of which undergo 11 safety checks. Visit our website to buy eggs online and elevate your protein intake with nutrition.",
         "descriptionLength": 309,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (309 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -374,24 +410,24 @@
         "titleLength": 23,
         "description": "LEGAL &amp; PRIVACY POLICY Effective date: 2021-11-20 1. Introduction Welcome to NUPA Technologies Private Limited (Eggoz) an IT Company in the field of Organic Eggs Distribution. NUPA Technologies Private Limited (Eggoz) (“us”, “we”, or “our”) operates http://eggoz.in (hereinafter referred to as “Service”) having the",
         "descriptionLength": 319,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (319 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -428,24 +464,24 @@
         "titleLength": 25,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -455,23 +491,23 @@
         "titleLength": 31,
         "description": "Your subscription has been cancelled We hope to see you soon! Please visit our store again for the valuable gifts and promotions!",
         "descriptionLength": 129,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -481,23 +517,23 @@
         "titleLength": 28,
         "description": "Receiving invoice reminders successfully cancelled",
         "descriptionLength": 50,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -507,23 +543,23 @@
         "titleLength": 32,
         "description": "Receiving these notifications successfully cancelled",
         "descriptionLength": 52,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -533,23 +569,23 @@
         "titleLength": 41,
         "description": "Receiving these notifications successfully cancelled You can resume it anytime in the app",
         "descriptionLength": 89,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -559,24 +595,24 @@
         "titleLength": 25,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -586,24 +622,24 @@
         "titleLength": 14,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -624,13 +660,13 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 122,
+        "words": 142,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "Thin content (122 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -671,23 +707,23 @@
         "titleLength": 18,
         "description": "Your complaint has been successfully submitted. Our team will get back to you as soon as possible.",
         "descriptionLength": 98,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -697,24 +733,24 @@
         "titleLength": 19,
         "description": "TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Select Packed Date (dd/mm/yyyy) Submit Thanks for Purchasing eggs from us! Your eggs have gone through 11 safety checks, and are delivered farm fresh. Here's the journey of your egg. EGGS LAID ON : Place of origin : Location of the farm : , EGGS RECEIVED &a",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -724,24 +760,24 @@
         "titleLength": 32,
         "description": "TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Submit Thanks for Purchasing eggs from us! Your eggs have gone through 11 safety checks, and are delivered farm fresh. Here's the journey of your egg. EGGS LAID ON : Place of origin : Location of the farm : , EGGS RECEIVED &amp; QUALITY CHECK DONE ON : Proc",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -777,24 +813,24 @@
         "titleLength": 27,
         "description": "Privacy PolicyThis privacy policy applies to the Eggoz Sales App (hereby referred to as \"Application\") for mobile devices that was created by Nupa Technologies Private Limited (hereby referred to as \"Service Provider\") as a Free service. This service is intended for use \"AS IS\". Information Collection and UseThe Applic",
         "descriptionLength": 320,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -841,24 +877,24 @@
         "titleLength": 13,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -915,24 +951,24 @@
         "titleLength": 33,
         "description": "Steps to Delete Your Eggoz Account: Open the Eggoz App and log in to your account. Navigate to the Profile section. Tap the Delete Account button. Review the confirmation message and confirm your request to permanently delete your account.",
         "descriptionLength": 239,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (239 chars)",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1007,24 +1043,24 @@
         "titleLength": 18,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1045,14 +1081,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 122,
+        "words": 142,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "Thin content (122 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1092,24 +1128,24 @@
         "titleLength": 20,
         "description": "",
         "descriptionLength": 0,
-        "h1": [],
+        "h1": [
+          "Get in touch"
+        ],
         "h2": [
           "Item added to your cart",
-          "Get in touch",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 59,
+        "words": 66,
         "schemaTypes": [
           "Organization"
         ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No H1",
-          "Thin content (59 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -2182,7 +2218,18 @@
   "previous": {
     "seoTotals": null
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "level": "low",
+      "area": "seo",
+      "message": "Not measured this run — Search Console not connected. Run `npm run auth:gsc` to authorise as yourself — no service account or property owner needed."
+    },
+    {
+      "level": "medium",
+      "area": "technical",
+      "message": "2 priority page(s) over the performance budget — avg 204ms response, 200KB."
+    }
+  ],
   "mode": "google-free",
   "discovery": {
     "method": "crawl-derived",
@@ -2414,7 +2461,7 @@
     "llmsTxt": "# Eggoz\n\n> Eggoz (Nupa Technologies Pvt. Ltd.) is a branded egg company in India. It runs a farmer-partner network and supplies fresh, traceable, date-stamped eggs across Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Jaipur through quick commerce (Blinkit, Zepto, Instamart), its own site, and modern retail.\n\n## What Eggoz sells\nFresh table eggs in branded, dated packs, including protein-enriched and speciality variants. Products are listed on Blinkit, Zepto, Instamart and at https://eggoz.in.\n\n## How Eggoz is different\n- Farmer-partner network with defined feed and husbandry protocols rather than open-market sourcing\n- Date-stamped packs so buyers can see freshness rather than infer it\n- Cold-chain distribution across 6 metros\n\n## Key pages\n- [Eggoz Nutrition | Farm Fresh Eggs You Can Trace](https://www.eggoz.com/): Eggoz Nutrition brings you farm-fresh eggs, tested with 11 safety checks and traced from farm to pack.\n- [Eggoz - Brown Eggs](https://www.eggoz.com/products/brown-eggs): Eggoz provides a premium range of brown eggs, rigorously tested through 11 safety checks, ensuring the finest quality wi\n- [Eggoz - White Eggs](https://www.eggoz.com/products/white-eggs): Eggoz's white eggs are sourced from hens on 100% herbal hen feed, containing bright orange yolk with multiple nutrients.\n- [Farm & Fable Free Range Brown Eggs\n – Eggoz](https://www.eggoz.com/products/farm-fable-eggs): Enjoy our free range eggs from Farm &amp; Fable, which are sourced from free-roaming hens to deliver exceptional taste, \n- [Protein Plus Eggs\n – Eggoz](https://www.eggoz.com/products/protein-plus-eggs): Fuel your day with Eggoz Protein Plus Eggs, delivering approximately 7 g of quality protein and all 9 essential amino ac\n- [Eggoz Nutrition White Eggs](https://www.eggoz.com/products/eggoz-premium-white-eggs): Power your day with Eggoz Nutrition White Eggs, farm-fresh eggs featuring rich, signature orange yolks and 6.5g of prote\n- [Nutrition Brown Eggs\n – Eggoz](https://www.eggoz.com/products/nutrition-brown-eggs): Fuel your day with farm-fresh brown eggs featuring signature orange yolks &amp; approximately 6.75 g of quality protein \n- [Farm to Plate\n – Eggoz](https://www.eggoz.com/pages/farm-to-plate): Why Choose Eggoz ? Eggoz eggs go through an extensive and thoughtful process straight from our farms so that you receive\n- [Why Choose Eggoz?](https://www.eggoz.com/pages/why-choose-eggoz): Every Eggoz egg is farm-fresh, sourced from hens fed 100% herbal feed, resulting in bright orange yolks. Our range inclu\n- [Terms and Conditions\n – Eggoz](https://www.eggoz.com/pages/terms-and-conditions): TERMS &amp; CONDITION – NUPA technologies Private Limited (Eggoz) 1. WELCOME TO EGGOZ 1.1. Thank you for using www.eggoz\n- [Privacy Policy\n – Eggoz](https://www.eggoz.com/pages/privacy-policy): LEGAL &amp; PRIVACY POLICY Effective date: 2021-11-20 1. Introduction Welcome to NUPA Technologies Private Limited (Eggo\n- [Shipping Policy\n – Eggoz](https://www.eggoz.com/pages/shipping-policy): Shipping Policy Delivery Times When you order products from our website, the delivery of the ordered products depends on\n- [My subscriptions\n – Eggoz](https://www.eggoz.com/pages/spurit-subscriptions): \n- [Subscription cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-invoices-cancelled): Your subscription has been cancelled We hope to see you soon! Please visit our store again for the valuable gifts and pr\n- [Reminders cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-reminders-cancelled): Receiving invoice reminders successfully cancelled\n- [Notifications cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-notifications-cancelled): Receiving these notifications successfully cancelled\n- [Merchant notifications cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-merchant-notifications-cancelled): Receiving these notifications successfully cancelled You can resume it anytime in the app\n- [Track Your Order\n – Eggoz](https://www.eggoz.com/pages/track-your-order): \n- [Blogs\n – Eggoz](https://www.eggoz.com/pages/blogs): \n- [Contact Us\n – Eggoz](https://www.eggoz.com/pages/contact-us): Call or WhatsApp Eggoz on 011 4119 3222 or email support@eggoz.in, Mon-Sat, 10 AM-7 PM IST. Share feedback or raise a co\n- [About_New\n – Eggoz](https://www.eggoz.com/pages/about_new): \n- [pop-trace\n – Eggoz](https://www.eggoz.com/pages/pop-trace): Your complaint has been successfully submitted. Our team will get back to you as soon as possible.\n- [test-trace\n – Eggoz](https://www.eggoz.com/pages/test-trace): TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Select Packed Date (dd/mm/yyyy) Submit Thanks for Purchas\n- [Test trace without date\n – Eggoz](https://www.eggoz.com/pages/test-trace-without-date): TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Submit Thanks for Purchasing eggs from us! Your eggs have\n- [Farm Locations\n – Eggoz](https://www.eggoz.com/pages/farm-locations): Welcome to Eggoz! Discover exactly where your eggs come from—check out our farm locations and learn more about our commi\n\n## Nutrition information\nEggoz publishes nutrition composition for its products. Eggoz does not claim that eggs treat, prevent, cure or manage any medical condition, in line with ASCI's Guidelines for Advertising of Food & Beverage Products, Addendum II.\n\n## Contact\nWebsite: https://eggoz.in\nInstagram: @eggoznutrition\n"
   },
   "content": {
-    "generatedAt": "2026-12-15T20:42:41.254Z",
+    "generatedAt": "2026-12-16T12:46:50.748Z",
     "opportunitiesConsidered": 8,
     "briefsGenerated": 0,
     "blockedByAsci": 0,
@@ -2422,7 +2469,7 @@
       {
         "id": "best egg brand in india",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AFbrE5XXC3QVMkmd",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5Rmzmx1XGPfyQX88G",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "best egg brand in india",
@@ -2434,7 +2481,7 @@
       {
         "id": "packaged eggs online",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AG5LhpMLx3Lf9Mdc",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RnTfiZsYo3hHypEJ",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "packaged eggs online",
@@ -2446,7 +2493,7 @@
       {
         "id": "branded eggs india",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AGYcnUKqcr1CBgge",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RnvqqmhnD6n4GtBq",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "branded eggs india",
@@ -2458,7 +2505,7 @@
       {
         "id": "antibiotic free eggs",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AH22oRCxWJTZnFZs",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RoPqZMbTyBcSnmgH",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "antibiotic free eggs",
@@ -2470,7 +2517,7 @@
       {
         "id": "cage free eggs india",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AHVSovyXt43oUzWV",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RorjKXf9pFWTbPEp",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "cage free eggs india",
@@ -2482,7 +2529,7 @@
       {
         "id": "protein in one egg",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AHyDAXBrVTV5FEJk",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RpKjmo3CvHJ1s4fT",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "protein in one egg",
@@ -2494,7 +2541,7 @@
       {
         "id": "eggs and cholesterol",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AJSbgtUWi1KoAu69",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5Rpng1qFozqsqUmgP",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "eggs and cholesterol",
@@ -2506,7 +2553,7 @@
       {
         "id": "egg nutrition facts",
         "status": "error",
-        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4AJuzi8HLDhfivVAx",
+        "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5RqFa2WMUi4Lwsa2g",
         "opportunity": {
           "source": "gap-coverage",
           "topic": "egg nutrition facts",

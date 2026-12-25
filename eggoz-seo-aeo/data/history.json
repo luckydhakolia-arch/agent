@@ -797,6 +797,12 @@
       "totalIssues": 234,
       "pagesWithIssues": 60,
       "pagesCrawled": 60
+    },
+    {
+      "date": "2026-12-25",
+      "totalIssues": 234,
+      "pagesWithIssues": 60,
+      "pagesCrawled": 60
     }
   ],
   "aeo": [
@@ -1562,6 +1568,13 @@
       "ownDomainCitationRate": 0,
       "avgBrandRank": null,
       "responsesCollected": 0
+    },
+    {
+      "date": "2026-12-25",
+      "mentionRate": 0,
+      "ownDomainCitationRate": 0,
+      "avgBrandRank": null,
+      "responsesCollected": 0
     }
   ],
   "perf": [
@@ -2194,6 +2207,12 @@
       "ttfbMs": 284,
       "totalKb": 217,
       "issues": 3
+    },
+    {
+      "date": "2026-12-25",
+      "ttfbMs": 246,
+      "totalKb": 217,
+      "issues": 3
     }
   ],
   "discovery": [
@@ -2719,6 +2738,11 @@
     },
     {
       "date": "2026-12-24",
+      "coverageGaps": 22,
+      "extractabilityGaps": 2
+    },
+    {
+      "date": "2026-12-25",
       "coverageGaps": 22,
       "extractabilityGaps": 2
     }

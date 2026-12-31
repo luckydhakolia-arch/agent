@@ -1,57 +1,96 @@
 {
-  "date": "2026-12-30",
-  "kind": "daily",
+  "date": "2026-12-31",
+  "kind": "free",
   "brand": "Eggoz",
   "seo": {
-    "error": "GSC_SERVICE_ACCOUNT_JSON is not set"
+    "skipped": true,
+    "reason": "Search Console not connected. Run `npm run auth:gsc` to authorise as yourself — no service account or property owner needed."
   },
   "psi": {
+    "method": "http-probe",
+    "note": "Credential-free measurement. Server timing and transferred weight are real; LCP/CLS/INP need a browser and are not measured.",
+    "budget": {
+      "ttfbMs": 800,
+      "htmlKb": 150,
+      "totalKb": 2048,
+      "blockingScripts": 5
+    },
     "pages": [
       {
         "url": "https://eggoz.in/",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "ttfbMs": 166,
+        "loadMs": 168,
+        "htmlKb": 195,
+        "totalKb": 230,
+        "weightMeasured": 23,
+        "weightUnknown": 41,
+        "blockingScripts": 0,
+        "scripts": 20,
+        "stylesheets": 13,
+        "images": 31,
+        "imagesNoDims": 29,
+        "imagesNoLazy": 12,
+        "issues": [
+          "Heavy HTML (195KB, budget 150KB)",
+          "29 images without width/height — layout shift risk"
+        ]
       },
       {
         "url": "https://eggoz.in/products",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "ttfbMs": 239,
+        "loadMs": 242,
+        "htmlKb": 141,
+        "totalKb": 177,
+        "weightMeasured": 24,
+        "weightUnknown": 23,
+        "blockingScripts": 0,
+        "scripts": 20,
+        "stylesheets": 15,
+        "images": 12,
+        "imagesNoDims": 1,
+        "imagesNoLazy": 1,
+        "issues": [
+          "1 images without width/height — layout shift risk"
+        ]
       },
       {
         "url": "https://eggoz.in/about",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "error": "HTTP 404"
       },
       {
         "url": "https://eggoz.in/blog",
-        "strategy": "mobile",
-        "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number"
+        "error": "HTTP 404"
       }
     ],
-    "avgPerformance": null,
-    "avgSeo": null
+    "avgTtfbMs": 203,
+    "avgTotalKb": 204,
+    "pagesOverBudget": 2,
+    "totalIssues": 3
   },
   "crawl": {
     "pagesCrawled": 60,
     "pagesWithIssues": 60,
-    "totalIssues": 234,
+    "totalIssues": 174,
     "hasLlmsTxt": true,
     "hasRobotsTxt": true,
     "robotsBlocksAiCrawlers": false,
     "issueCounts": {
       "Missing title": 1,
       "Missing meta description": 32,
-      "No H1": 6,
+      "No H1": 5,
       "Missing canonical": 1,
       "Missing Open Graph tags": 1,
-      "No structured data (JSON-LD)": 60,
+      "No structured data (JSON-LD)": 1,
       "No question-shaped headings — poor answer-engine extractability": 51,
       "images missing alt text": 14,
       "Meta description too long": 14,
       "Thin content": 49,
       "Multiple H1 tags": 5
     },
-    "schemaCoverage": {},
+    "schemaCoverage": {
+      "Organization": 59,
+      "WebSite": 1
+    },
     "pages": [
       {
         "url": "https://www.eggoz.com/agents.md",
@@ -81,8 +120,11 @@
         "titleLength": 47,
         "description": "Eggoz Nutrition brings you farm-fresh eggs, tested with 11 safety checks and traced from farm to pack.",
         "descriptionLength": 102,
-        "h1": [],
+        "h1": [
+          ""
+        ],
         "h2": [
+          "Item added to your cart",
           "Everyday nutrition, backed by quality you can trust.",
           "What makes our yolks orange",
           "A Promise of Quality, Every Day",
@@ -98,12 +140,13 @@
         "questionHeadings": [
           "What makes our yolks orange"
         ],
-        "words": 425,
-        "schemaTypes": [],
+        "words": 436,
+        "schemaTypes": [
+          "Organization",
+          "WebSite"
+        ],
         "imagesMissingAlt": 11,
         "issues": [
-          "No H1",
-          "No structured data (JSON-LD)",
           "11 images missing alt text"
         ]
       },
@@ -117,19 +160,21 @@
           "Nutrition Brown Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 72,
-        "schemaTypes": [],
+        "words": 83,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 18,
         "issues": [
           "Meta description too long (177 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (72 words)",
+          "Thin content (83 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "18 images missing alt text"
         ]
@@ -144,18 +189,20 @@
           "Nutrition White Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 72,
-        "schemaTypes": [],
+        "words": 83,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 15,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (72 words)",
+          "Thin content (83 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "15 images missing alt text"
         ]
@@ -170,19 +217,21 @@
           "Farm & Fable Free Range Brown Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 136,
-        "schemaTypes": [],
+        "words": 147,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 8,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (136 words)",
+          "Thin content (147 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "8 images missing alt text"
         ]
@@ -197,19 +246,21 @@
           "Protein Plus Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 140,
-        "schemaTypes": [],
+        "words": 151,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 12,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (140 words)",
+          "Thin content (151 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "12 images missing alt text"
         ]
@@ -224,19 +275,21 @@
           "Eggoz Nutrition White Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 142,
-        "schemaTypes": [],
+        "words": 153,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 10,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (142 words)",
+          "Thin content (153 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "10 images missing alt text"
         ]
@@ -251,19 +304,21 @@
           "Nutrition Brown Eggs"
         ],
         "h2": [
+          "Item added to your cart",
           "Our Most Loved Products",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 145,
-        "schemaTypes": [],
+        "words": 156,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 10,
         "issues": [
           "Meta description too long (319 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (145 words)",
+          "Thin content (156 words)",
           "No question-shaped headings — poor answer-engine extractability",
           "10 images missing alt text"
         ]
@@ -278,18 +333,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -303,18 +360,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (309 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -326,19 +385,21 @@
         "descriptionLength": 320,
         "h1": [],
         "h2": [
+          "Item added to your cart",
           "Terms and Conditions",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 3270,
-        "schemaTypes": [],
+        "words": 3281,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
           "No H1",
-          "No structured data (JSON-LD)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -352,18 +413,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (319 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -375,20 +438,22 @@
         "descriptionLength": 320,
         "h1": [],
         "h2": [
+          "Item added to your cart",
           "Shipping Policy",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 216,
-        "schemaTypes": [],
+        "words": 227,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
           "No H1",
-          "No structured data (JSON-LD)",
-          "Thin content (216 words)",
+          "Thin content (227 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -402,18 +467,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -427,17 +494,19 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -451,17 +520,19 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -475,17 +546,19 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -499,17 +572,19 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -523,18 +598,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -548,18 +625,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -573,18 +652,20 @@
           "Get in Touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Raise your Concern Here",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 131,
-        "schemaTypes": [],
+        "words": 142,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (131 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -598,6 +679,7 @@
           "About us"
         ],
         "h2": [
+          "Item added to your cart",
           "Note from our founders",
           "Our Team & Moments",
           "Meet Our Farmers",
@@ -607,12 +689,13 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 309,
-        "schemaTypes": [],
+        "words": 320,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 1,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
           "No question-shaped headings — poor answer-engine extractability",
           "1 images missing alt text"
         ]
@@ -627,17 +710,19 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -651,18 +736,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -676,18 +763,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -699,19 +788,21 @@
         "descriptionLength": 156,
         "h1": [],
         "h2": [
+          "Item added to your cart",
           "Farm Locations",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 189,
-        "schemaTypes": [],
+        "words": 200,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "No H1",
-          "No structured data (JSON-LD)",
-          "Thin content (189 words)",
+          "Thin content (200 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -725,18 +816,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (320 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -751,6 +844,7 @@
           "Every Egg Has A Story"
         ],
         "h2": [
+          "Item added to your cart",
           "—",
           "—",
           "Your Egg’s Journey",
@@ -766,12 +860,13 @@
           "What Did The Hen Eat?",
           "Why This Matters"
         ],
-        "words": 535,
-        "schemaTypes": [],
+        "words": 546,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 23,
         "issues": [
           "Multiple H1 tags (2)",
-          "No structured data (JSON-LD)",
           "23 images missing alt text"
         ]
       },
@@ -785,18 +880,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -816,9 +913,12 @@
           "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report",
+          "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report"
         ],
         "h2": [
+          "Item added to your cart",
+          "Key Highlights",
           "Key Highlights",
           "Key Highlights",
           "Key Highlights",
@@ -831,16 +931,16 @@
           "Key Highlights",
           "Frequently Asked Questions (FAQ)",
           "Main Menu",
-          "Legal",
-          "Contact us :"
+          "Legal"
         ],
         "questionHeadings": [],
-        "words": 2731,
-        "schemaTypes": [],
+        "words": 2849,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 1,
         "issues": [
-          "Multiple H1 tags (10)",
-          "No structured data (JSON-LD)",
+          "Multiple H1 tags (11)",
           "No question-shaped headings — poor answer-engine extractability",
           "1 images missing alt text"
         ]
@@ -855,18 +955,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Meta description too long (239 chars)",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -881,6 +983,7 @@
           "Every Egg Has A Story"
         ],
         "h2": [
+          "Item added to your cart",
           "—",
           "—",
           "Your Egg’s Journey",
@@ -896,13 +999,14 @@
           "What Did The Hen Eat?",
           "Why This Matters"
         ],
-        "words": 535,
-        "schemaTypes": [],
+        "words": 546,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 23,
         "issues": [
           "Missing meta description",
           "Multiple H1 tags (2)",
-          "No structured data (JSON-LD)",
           "23 images missing alt text"
         ]
       },
@@ -916,18 +1020,20 @@
           "Get farm-fresh eggs on your phone"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 37,
-        "schemaTypes": [],
+        "words": 48,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (37 words)",
+          "Thin content (48 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -941,18 +1047,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -966,19 +1074,21 @@
           "Get in Touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Raise your Concern Here",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 131,
-        "schemaTypes": [],
+        "words": 142,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (131 words)",
+          "Thin content (142 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -992,6 +1102,7 @@
           "About us"
         ],
         "h2": [
+          "Item added to your cart",
           "Note from our founders",
           "Our Team & Moments",
           "Meet Our Farmers",
@@ -1001,11 +1112,12 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 309,
-        "schemaTypes": [],
+        "words": 320,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 1,
         "issues": [
-          "No structured data (JSON-LD)",
           "No question-shaped headings — poor answer-engine extractability",
           "1 images missing alt text"
         ]
@@ -1020,18 +1132,20 @@
           "Get in touch"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 55,
-        "schemaTypes": [],
+        "words": 66,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (55 words)",
+          "Thin content (66 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1046,6 +1160,7 @@
           "Every Egg Has A Story"
         ],
         "h2": [
+          "Item added to your cart",
           "—",
           "—",
           "Your Egg’s Journey",
@@ -1061,13 +1176,14 @@
           "What Did The Hen Eat?",
           "Why This Matters"
         ],
-        "words": 535,
-        "schemaTypes": [],
+        "words": 546,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 23,
         "issues": [
           "Missing meta description",
           "Multiple H1 tags (2)",
-          "No structured data (JSON-LD)",
           "23 images missing alt text"
         ]
       },
@@ -1079,19 +1195,21 @@
         "descriptionLength": 0,
         "h1": [],
         "h2": [
+          "Item added to your cart",
           "Privacy Policy",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 4258,
-        "schemaTypes": [],
+        "words": 4269,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
           "No H1",
-          "No structured data (JSON-LD)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1111,9 +1229,12 @@
           "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report",
+          "Antibiotics, Drugs & Pesticides Report",
           "Antibiotics, Drugs & Pesticides Report"
         ],
         "h2": [
+          "Item added to your cart",
+          "Key Highlights",
           "Key Highlights",
           "Key Highlights",
           "Key Highlights",
@@ -1126,17 +1247,17 @@
           "Key Highlights",
           "Frequently Asked Questions (FAQ)",
           "Main Menu",
-          "Legal",
-          "Contact us :"
+          "Legal"
         ],
         "questionHeadings": [],
-        "words": 2731,
-        "schemaTypes": [],
+        "words": 2849,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 1,
         "issues": [
           "Missing meta description",
-          "Multiple H1 tags (10)",
-          "No structured data (JSON-LD)",
+          "Multiple H1 tags (11)",
           "No question-shaped headings — poor answer-engine extractability",
           "1 images missing alt text"
         ]
@@ -1151,18 +1272,20 @@
           "Get farm-fresh eggs on your phone"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 37,
-        "schemaTypes": [],
+        "words": 48,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (37 words)",
+          "Thin content (48 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1176,18 +1299,20 @@
           "Fresh eggs, every morning"
         ],
         "h2": [
+          "Item added to your cart",
           "Main Menu",
           "Legal",
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 42,
-        "schemaTypes": [],
+        "words": 53,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (42 words)",
+          "Thin content (53 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1201,6 +1326,7 @@
           "Help us make Eggoz better"
         ],
         "h2": [
+          "Item added to your cart",
           "How would you rate the quality of our eggs?",
           "Did our 5–8 AM next-morning delivery work for you?",
           "How easy was it to use the Eggoz app?",
@@ -1221,13 +1347,14 @@
           "Are you buying eggs from somewhere else now?",
           "Which products would you like us to add?"
         ],
-        "words": 223,
-        "schemaTypes": [],
+        "words": 234,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (223 words)"
+          "Thin content (234 words)"
         ]
       },
       {
@@ -1240,6 +1367,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1249,12 +1377,13 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1268,6 +1397,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1277,13 +1407,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1297,6 +1428,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1306,13 +1438,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1326,6 +1459,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1335,13 +1469,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1355,6 +1490,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1364,13 +1500,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1384,6 +1521,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1393,13 +1531,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1413,6 +1552,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1422,13 +1562,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1442,6 +1583,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1451,13 +1593,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1471,6 +1614,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1480,13 +1624,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1500,6 +1645,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1509,13 +1655,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1529,6 +1676,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1538,13 +1686,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1558,6 +1707,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1567,13 +1717,14 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1587,6 +1738,7 @@
           "Shop the Eggoz range"
         ],
         "h2": [
+          "Item added to your cart",
           "Nutrition Brown Eggs",
           "Eggoz Nutrition White Eggs",
           "Protein Plus Eggs",
@@ -1596,12 +1748,13 @@
           "Contact us :"
         ],
         "questionHeadings": [],
-        "words": 93,
-        "schemaTypes": [],
+        "words": 104,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
-          "No structured data (JSON-LD)",
-          "Thin content (93 words)",
+          "Thin content (104 words)",
           "No question-shaped headings — poor answer-engine extractability"
         ]
       },
@@ -1615,6 +1768,7 @@
           "Our Blog"
         ],
         "h2": [
+          "Item added to your cart",
           "The Cheese Chilli Omelette Recipe",
           "Ideas for a healthier everyday",
           "Main Menu",
@@ -1626,13 +1780,14 @@
           "How Choline in Eggs Supports Fetal Development",
           "Are Eggs Good For Your Bone Health?"
         ],
-        "words": 221,
-        "schemaTypes": [],
+        "words": 232,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (221 words)"
+          "Thin content (232 words)"
         ]
       },
       {
@@ -1645,6 +1800,7 @@
           "Our Blog"
         ],
         "h2": [
+          "Item added to your cart",
           "The Cheese Chilli Omelette Recipe",
           "Ideas for a healthier everyday",
           "Main Menu",
@@ -1656,13 +1812,14 @@
           "How Choline in Eggs Supports Fetal Development",
           "Are Eggs Good For Your Bone Health?"
         ],
-        "words": 221,
-        "schemaTypes": [],
+        "words": 232,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (221 words)"
+          "Thin content (232 words)"
         ]
       },
       {
@@ -1675,6 +1832,7 @@
           "Our Blog"
         ],
         "h2": [
+          "Item added to your cart",
           "The Cheese Chilli Omelette Recipe",
           "Ideas for a healthier everyday",
           "Main Menu",
@@ -1686,13 +1844,14 @@
           "How Choline in Eggs Supports Fetal Development",
           "Are Eggs Good For Your Bone Health?"
         ],
-        "words": 221,
-        "schemaTypes": [],
+        "words": 232,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (221 words)"
+          "Thin content (232 words)"
         ]
       },
       {
@@ -1705,6 +1864,7 @@
           "Our Blog"
         ],
         "h2": [
+          "Item added to your cart",
           "The Cheese Chilli Omelette Recipe",
           "Ideas for a healthier everyday",
           "Main Menu",
@@ -1716,13 +1876,14 @@
           "How Choline in Eggs Supports Fetal Development",
           "Are Eggs Good For Your Bone Health?"
         ],
-        "words": 221,
-        "schemaTypes": [],
+        "words": 232,
+        "schemaTypes": [
+          "Organization"
+        ],
         "imagesMissingAlt": 0,
         "issues": [
           "Missing meta description",
-          "No structured data (JSON-LD)",
-          "Thin content (221 words)"
+          "Thin content (232 words)"
         ]
       }
     ]
@@ -2057,12 +2218,23 @@
       }
     ]
   },
-  "aeoDate": "2026-12-30",
-  "briefsDate": "2026-12-30",
+  "aeoDate": "2026-12-31",
+  "briefsDate": "2026-12-31",
   "previous": {
     "seoTotals": null
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "level": "low",
+      "area": "seo",
+      "message": "Not measured this run — Search Console not connected. Run `npm run auth:gsc` to authorise as yourself — no service account or property owner needed."
+    },
+    {
+      "level": "medium",
+      "area": "technical",
+      "message": "2 priority page(s) over the performance budget — avg 203ms response, 204KB."
+    }
+  ],
   "mode": "google-free",
   "discovery": {
     "method": "crawl-derived",
@@ -2171,14 +2343,18 @@
       {
         "url": "https://www.eggoz.com/pages/quality-reports",
         "title": "Egg Quality Lab Reports: Antibiotics & Pesticides – Eggoz",
-        "words": 2731,
-        "schemaTypes": []
+        "words": 2849,
+        "schemaTypes": [
+          "Organization"
+        ]
       },
       {
         "url": "https://www.eggoz.com/pages/copy-of-quality-reports",
         "title": "Copy of Quality Reports – Eggoz",
-        "words": 2731,
-        "schemaTypes": []
+        "words": 2849,
+        "schemaTypes": [
+          "Organization"
+        ]
       }
     ]
   },
@@ -2189,46 +2365,18 @@
     "threads": []
   },
   "schema": {
-    "coverage": {},
+    "coverage": {
+      "Organization": 59,
+      "WebSite": 1
+    },
     "missingTypes": [
-      "Organization — no entity definition anywhere on the site",
-      "WebSite — no sitelinks search box eligibility",
       "FAQPage — no FAQ markup, the highest-leverage AEO schema for your category",
       "Product — no product markup, so no rich results and no price surfacing",
       "BreadcrumbList — weaker SERP presentation",
       "Article/BlogPosting — blog content is not marked up"
     ],
     "pagesWithoutSchema": [
-      "https://www.eggoz.com/agents.md",
-      "https://www.eggoz.com/",
-      "https://www.eggoz.com/products/brown-eggs",
-      "https://www.eggoz.com/products/white-eggs",
-      "https://www.eggoz.com/products/farm-fable-eggs",
-      "https://www.eggoz.com/products/protein-plus-eggs",
-      "https://www.eggoz.com/products/eggoz-premium-white-eggs",
-      "https://www.eggoz.com/products/nutrition-brown-eggs",
-      "https://www.eggoz.com/pages/farm-to-plate",
-      "https://www.eggoz.com/pages/why-choose-eggoz",
-      "https://www.eggoz.com/pages/terms-and-conditions",
-      "https://www.eggoz.com/pages/privacy-policy",
-      "https://www.eggoz.com/pages/shipping-policy",
-      "https://www.eggoz.com/pages/spurit-subscriptions",
-      "https://www.eggoz.com/pages/spurit-invoices-cancelled",
-      "https://www.eggoz.com/pages/spurit-reminders-cancelled",
-      "https://www.eggoz.com/pages/spurit-notifications-cancelled",
-      "https://www.eggoz.com/pages/spurit-merchant-notifications-cancelled",
-      "https://www.eggoz.com/pages/track-your-order",
-      "https://www.eggoz.com/pages/blogs",
-      "https://www.eggoz.com/pages/contact-us",
-      "https://www.eggoz.com/pages/about_new",
-      "https://www.eggoz.com/pages/pop-trace",
-      "https://www.eggoz.com/pages/test-trace",
-      "https://www.eggoz.com/pages/test-trace-without-date",
-      "https://www.eggoz.com/pages/farm-locations",
-      "https://www.eggoz.com/pages/app-privacy-policy",
-      "https://www.eggoz.com/pages/know-your-eggs",
-      "https://www.eggoz.com/pages/eggoz-careers",
-      "https://www.eggoz.com/pages/quality-reports"
+      "https://www.eggoz.com/agents.md"
     ],
     "readyToPaste": {
       "organization": {
@@ -2313,7 +2461,7 @@
     "llmsTxt": "# Eggoz\n\n> Eggoz (Nupa Technologies Pvt. Ltd.) is a branded egg company in India. It runs a farmer-partner network and supplies fresh, traceable, date-stamped eggs across Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Jaipur through quick commerce (Blinkit, Zepto, Instamart), its own site, and modern retail.\n\n## What Eggoz sells\nFresh table eggs in branded, dated packs, including protein-enriched and speciality variants. Products are listed on Blinkit, Zepto, Instamart and at https://eggoz.in.\n\n## How Eggoz is different\n- Farmer-partner network with defined feed and husbandry protocols rather than open-market sourcing\n- Date-stamped packs so buyers can see freshness rather than infer it\n- Cold-chain distribution across 6 metros\n\n## Key pages\n- [Eggoz Nutrition | Farm Fresh Eggs You Can Trace](https://www.eggoz.com/): Eggoz Nutrition brings you farm-fresh eggs, tested with 11 safety checks and traced from farm to pack.\n- [Eggoz - Brown Eggs](https://www.eggoz.com/products/brown-eggs): Eggoz provides a premium range of brown eggs, rigorously tested through 11 safety checks, ensuring the finest quality wi\n- [Eggoz - White Eggs](https://www.eggoz.com/products/white-eggs): Eggoz's white eggs are sourced from hens on 100% herbal hen feed, containing bright orange yolk with multiple nutrients.\n- [Farm & Fable Free Range Brown Eggs\n – Eggoz](https://www.eggoz.com/products/farm-fable-eggs): Enjoy our free range eggs from Farm &amp; Fable, which are sourced from free-roaming hens to deliver exceptional taste, \n- [Protein Plus Eggs\n – Eggoz](https://www.eggoz.com/products/protein-plus-eggs): Fuel your day with Eggoz Protein Plus Eggs, delivering approximately 7 g of quality protein and all 9 essential amino ac\n- [Eggoz Nutrition White Eggs](https://www.eggoz.com/products/eggoz-premium-white-eggs): Power your day with Eggoz Nutrition White Eggs, farm-fresh eggs featuring rich, signature orange yolks and 6.5g of prote\n- [Nutrition Brown Eggs\n – Eggoz](https://www.eggoz.com/products/nutrition-brown-eggs): Fuel your day with farm-fresh brown eggs featuring signature orange yolks &amp; approximately 6.75 g of quality protein \n- [Farm to Plate\n – Eggoz](https://www.eggoz.com/pages/farm-to-plate): Why Choose Eggoz ? Eggoz eggs go through an extensive and thoughtful process straight from our farms so that you receive\n- [Why Choose Eggoz?](https://www.eggoz.com/pages/why-choose-eggoz): Every Eggoz egg is farm-fresh, sourced from hens fed 100% herbal feed, resulting in bright orange yolks. Our range inclu\n- [Terms and Conditions\n – Eggoz](https://www.eggoz.com/pages/terms-and-conditions): TERMS &amp; CONDITION – NUPA technologies Private Limited (Eggoz) 1. WELCOME TO EGGOZ 1.1. Thank you for using www.eggoz\n- [Privacy Policy\n – Eggoz](https://www.eggoz.com/pages/privacy-policy): LEGAL &amp; PRIVACY POLICY Effective date: 2021-11-20 1. Introduction Welcome to NUPA Technologies Private Limited (Eggo\n- [Shipping Policy\n – Eggoz](https://www.eggoz.com/pages/shipping-policy): Shipping Policy Delivery Times When you order products from our website, the delivery of the ordered products depends on\n- [My subscriptions\n – Eggoz](https://www.eggoz.com/pages/spurit-subscriptions): \n- [Subscription cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-invoices-cancelled): Your subscription has been cancelled We hope to see you soon! Please visit our store again for the valuable gifts and pr\n- [Reminders cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-reminders-cancelled): Receiving invoice reminders successfully cancelled\n- [Notifications cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-notifications-cancelled): Receiving these notifications successfully cancelled\n- [Merchant notifications cancelled\n – Eggoz](https://www.eggoz.com/pages/spurit-merchant-notifications-cancelled): Receiving these notifications successfully cancelled You can resume it anytime in the app\n- [Track Your Order\n – Eggoz](https://www.eggoz.com/pages/track-your-order): \n- [Blogs\n – Eggoz](https://www.eggoz.com/pages/blogs): \n- [Contact Us\n – Eggoz](https://www.eggoz.com/pages/contact-us): Call or WhatsApp Eggoz on 011 4119 3222 or email support@eggoz.in, Mon-Sat, 10 AM-7 PM IST. Share feedback or raise a co\n- [About_New\n – Eggoz](https://www.eggoz.com/pages/about_new): \n- [pop-trace\n – Eggoz](https://www.eggoz.com/pages/pop-trace): Your complaint has been successfully submitted. Our team will get back to you as soon as possible.\n- [test-trace\n – Eggoz](https://www.eggoz.com/pages/test-trace): TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Select Packed Date (dd/mm/yyyy) Submit Thanks for Purchas\n- [Test trace without date\n – Eggoz](https://www.eggoz.com/pages/test-trace-without-date): TRACE THE JOURNEY OF YOUR EGGOZ EGG Select Your Batch Number * Submit Thanks for Purchasing eggs from us! Your eggs have\n- [Farm Locations\n – Eggoz](https://www.eggoz.com/pages/farm-locations): Welcome to Eggoz! Discover exactly where your eggs come from—check out our farm locations and learn more about our commi\n\n## Nutrition information\nEggoz publishes nutrition composition for its products. Eggoz does not claim that eggs treat, prevent, cure or manage any medical condition, in line with ASCI's Guidelines for Advertising of Food & Beverage Products, Addendum II.\n\n## Contact\nWebsite: https://eggoz.in\nInstagram: @eggoznutrition\n"
   },
   "content": {
-    "generatedAt": "2026-12-30T08:17:47.763Z",
+    "generatedAt": "2026-12-31T08:19:37.216Z",
     "opportunitiesConsidered": 8,
     "briefsGenerated": 0,
     "blockedByAsci": 0,
